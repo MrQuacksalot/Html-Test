@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Html Test</title>
+</head>
+<body>
+    <h1>This is an html clicker test</h1>
+    <button type="button">Gain Codecoins</button>
+</body>
+</html>
